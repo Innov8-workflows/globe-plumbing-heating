@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en" style="scroll-behavior:smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Globe Plumbing and Heating | Expert Plumber in Sheffield S12 2LJ | 24/7 Emergency</title>
+<meta name="description" content="Globe Plumbing and Heating — Father & son plumbing team in Gleadless, Sheffield. 5.0 stars, 30 reviews. Bathroom refits, boiler servicing, gas safety checks. 24/7 emergency service. Call +447528321489.">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--primary:#0d1b2a;--primary-light:#1b2d45;--accent:#f4a623;--accent-hover:#e09510;--text:#374151;--text-light:#6b7280;--bg:#ffffff;--bg-alt:#f8f9fa;--card-bg:#ffffff;--border:#e5e7eb;--shadow:0 2px 8px rgba(0,0,0,0.08);--shadow-hover:0 8px 24px rgba(0,0,0,0.15);--radius:8px;--max-w:1200px;--green:#25d366}
+html{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;color:var(--text);line-height:1.6;font-size:16px}
+body{background:var(--bg);overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.container{max-width:var(--max-w);margin:0 auto;padding:0 24px}
+section{padding:80px 24px}
+@media(max-width:768px){section{padding:48px 16px}}
+
+/* HEADER */
+.header{position:fixed;top:0;left:0;width:100%;z-index:1000;background:var(--primary);transition:box-shadow .3s ease}
+.header.scrolled{box-shadow:0 2px 20px rgba(0,0,0,0.3)}
+.header-inner{max-width:var(--max-w);margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-size:1.25rem;font-weight:800;color:#fff;letter-spacing:-0.5px;white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav-links{display:flex;align-items:center;gap:28px;list-style:none}
+.nav-links a{color:rgba(255,255,255,0.85);font-weight:500;font-size:.95rem;transition:color .2s}
+.nav-links a:hover{color:var(--accent)}
+.nav-cta{display:inline-flex;align-items:center;gap:6px;background:var(--accent);color:var(--primary);padding:10px 20px;border-radius:var(--radius);font-weight:700;font-size:.95rem;transition:background .2s,transform .2s;white-space:nowrap}
+.nav-cta:hover{background:var(--accent-hover);transform:translateY(-1px)}
+.hamburger{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:4px}
+.hamburger span{display:block;width:24px;height:2.5px;background:#fff;border-radius:2px;transition:transform .3s,opacity .3s}
+.hamburger.active span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+.hamburger.active span:nth-child(2){opacity:0}
+.hamburger.active span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+.mobile-menu{display:none;position:fixed;top:64px;left:0;width:100%;background:var(--primary-light);flex-direction:column;padding:16px;gap:0;z-index:999;border-top:1px solid rgba(255,255,255,0.1)}
+.mobile-menu.open{display:flex}
+.mobile-menu a{color:#fff;padding:14px 16px;font-size:1rem;font-weight:500;border-bottom:1px solid rgba(255,255,255,0.08);transition:background .2s}
+.mobile-menu a:hover{background:rgba(255,255,255,0.05)}
+.mobile-menu .mobile-call{display:block;text-align:center;background:var(--accent);color:var(--primary);padding:14px;border-radius:var(--radius);font-weight:700;font-size:1rem;margin-top:8px}
+@media(max-width:768px){
+.nav-links{display:none}
+.hamburger{display:flex}
+}
+
+/* HERO */
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--primary) 0%,#162a44 40%,#1a3556 100%);position:relative;overflow:hidden;padding:120px 24px 80px}
+.hero::before{content:'';position:absolute;top:-50%;right:-30%;width:80%;height:200%;background:radial-gradient(circle,rgba(244,166,35,0.08) 0%,transparent 60%);pointer-events:none}
+.hero::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:120px;background:linear-gradient(to top,rgba(13,27,42,0.4),transparent);pointer-events:none}
+.hero-content{max-width:800px;text-align:center;position:relative;z-index:1}
+.emergency-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(244,166,35,0.15);border:1px solid rgba(244,166,35,0.4);color:var(--accent);padding:8px 20px;border-radius:50px;font-weight:700;font-size:.9rem;margin-bottom:24px;animation:pulse-badge 2s ease-in-out infinite}
+@keyframes pulse-badge{0%,100%{box-shadow:0 0 0 0 rgba(244,166,35,0.3)}50%{box-shadow:0 0 0 10px rgba(244,166,35,0)}}
+.hero h1{font-size:clamp(2rem,5vw,3.5rem);font-weight:800;color:#fff;line-height:1.1;margin-bottom:20px;letter-spacing:-1px}
+.hero h1 span{color:var(--accent)}
+.hero-sub{color:rgba(255,255,255,0.8);font-size:clamp(1rem,2.5vw,1.2rem);line-height:1.7;margin-bottom:36px;max-width:650px;margin-left:auto;margin-right:auto}
+.hero-buttons{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-bottom:36px}
+.btn-primary{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:var(--primary);padding:16px 32px;border-radius:var(--radius);font-weight:700;font-size:1.1rem;transition:all .2s;border:2px solid var(--accent)}
+.btn-primary:hover{background:var(--accent-hover);border-color:var(--accent-hover);transform:translateY(-2px);box-shadow:0 8px 20px rgba(244,166,35,0.3)}
+.btn-outline{display:inline-flex;align-items:center;gap:8px;background:transparent;color:#fff;padding:16px 32px;border-radius:var(--radius);font-weight:700;font-size:1.1rem;border:2px solid rgba(255,255,255,0.5);transition:all .2s}
+.btn-outline:hover{border-color:#fff;background:rgba(255,255,255,0.1);transform:translateY(-2px)}
+.trust-bar{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.trust-pill{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.15);color:rgba(255,255,255,0.9);padding:8px 16px;border-radius:50px;font-size:.85rem;font-weight:600;backdrop-filter:blur(4px)}
+
+/* SECTION HEADINGS */
+.section-heading{text-align:center;margin-bottom:48px}
+.section-heading h2{font-size:2rem;font-weight:700;color:var(--primary);display:inline-block;position:relative;padding-bottom:12px}
+.section-heading h2::after{content:'';position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:60px;height:4px;background:var(--accent);border-radius:2px}
+.section-heading p{color:var(--text-light);margin-top:12px;font-size:1.05rem}
+
+/* ABOUT */
+.about{background:var(--bg-alt)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+@media(max-width:768px){.about-grid{grid-template-columns:1fr;gap:32px}}
+.about-text p{margin-bottom:16px;color:var(--text);font-size:1.05rem}
+.about-text p:last-child{margin-bottom:0}
+.lgbtq-badge{display:inline-flex;align-items:center;gap:6px;background:linear-gradient(135deg,#ff6b6b,#ffa500,#ffd700,#4caf50,#2196f3,#9c27b0);color:#fff;padding:6px 14px;border-radius:50px;font-size:.85rem;font-weight:700;margin-top:12px;text-shadow:0 1px 2px rgba(0,0,0,0.3)}
+.stats-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.stat-card{background:var(--card-bg);border:1px solid var(--border);border-radius:var(--radius);padding:24px 20px;text-align:center;box-shadow:var(--shadow);transition:all .2s}
+.stat-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover)}
+.stat-card .stat-icon{font-size:2rem;margin-bottom:8px}
+.stat-card .stat-value{font-size:1.75rem;font-weight:800;color:var(--primary);margin-bottom:4px}
+.stat-card .stat-label{font-size:.85rem;color:var(--text-light);font-weight:500}
+
+/* SERVICES */
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+@media(max-width:1024px){.services-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:768px){.services-grid{grid-template-columns:1fr}}
+.service-card{background:var(--card-bg);border:1px solid var(--border);border-radius:var(--radius);padding:32px 24px;text-align:center;box-shadow:var(--shadow);transition:all .2s;cursor:default}
+.service-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover);border-color:var(--accent)}
+.service-card .service-icon{font-size:2.5rem;margin-bottom:16px}
+.service-card h3{font-size:1.15rem;font-weight:700;color:var(--primary);margin-bottom:10px}
+.service-card p{color:var(--text-light);font-size:.95rem;line-height:1.6}
+
+/* PORTFOLIO */
+.portfolio{background:var(--bg-alt)}
+.portfolio-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+@media(max-width:768px){.portfolio-grid{grid-template-columns:1fr}}
+.portfolio-card{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--border);background:var(--card-bg);transition:all .2s}
+.portfolio-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover)}
+.ba-split{display:flex;aspect-ratio:4/3;position:relative}
+.ba-side{flex:1;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;padding:20px}
+.ba-before{background:#333}
+.ba-after{background:var(--accent)}
+.ba-side span.ba-label{font-size:.7rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,0.7)}
+.ba-side span.ba-icon{font-size:2rem;color:#fff}
+.ba-side span.ba-text{color:#fff;font-weight:600;font-size:.9rem}
+.ba-divider{width:3px;background:rgba(255,255,255,0.4);position:relative;z-index:1}
+.portfolio-caption{padding:16px 20px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.portfolio-caption p{font-size:.9rem;color:var(--text-light)}
+.demo-badge{font-size:.7rem;background:var(--bg-alt);border:1px solid var(--border);padding:4px 10px;border-radius:50px;color:var(--text-light);font-weight:600}
+
+/* REVIEWS */
+.reviews-header{text-align:center;margin-bottom:16px}
+.overall-rating{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:var(--primary);padding:10px 24px;border-radius:50px;font-weight:800;font-size:1.1rem;margin-bottom:40px}
+.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+@media(max-width:768px){.reviews-grid{grid-template-columns:1fr}}
+.review-card{background:var(--card-bg);border:1px solid var(--border);border-radius:var(--radius);padding:32px 28px;box-shadow:var(--shadow);transition:all .2s;position:relative}
+.review-card:nth-child(even){background:#fffbf2}
+.review-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover)}
+.review-quote{font-size:3rem;color:var(--accent);line-height:1;margin-bottom:8px;font-family:Georgia,serif}
+.review-text{font-size:.95rem;color:var(--text);line-height:1.7;margin-bottom:20px;font-style:italic}
+.review-author{font-weight:700;color:var(--primary);font-size:.95rem;margin-bottom:6px}
+.review-stars{color:var(--accent);font-size:1rem;letter-spacing:2px}
+
+/* CONTACT */
+.contact{background:var(--bg-alt)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+@media(max-width:768px){.contact-grid{grid-template-columns:1fr}}
+.form-group{margin-bottom:20px}
+.form-group label{display:block;font-weight:600;font-size:.9rem;color:var(--primary);margin-bottom:6px}
+.form-group input,.form-group textarea{width:100%;padding:12px 16px;border:1px solid var(--border);border-radius:var(--radius);font-size:1rem;font-family:inherit;transition:border-color .2s,box-shadow .2s;background:var(--bg)}
+.form-group input:focus,.form-group textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(244,166,35,0.15)}
+.form-group textarea{resize:vertical;min-height:120px}
+.btn-submit{width:100%;padding:16px;background:var(--accent);color:var(--primary);border:none;border-radius:var(--radius);font-size:1.1rem;font-weight:700;cursor:pointer;transition:all .2s;font-family:inherit}
+.btn-submit:hover{background:var(--accent-hover);transform:translateY(-2px);box-shadow:0 6px 16px rgba(244,166,35,0.3)}
+.form-note{margin-top:12px;font-size:.85rem;color:var(--text-light);text-align:center}
+.contact-info{display:flex;flex-direction:column;gap:20px}
+.contact-item{display:flex;gap:14px;align-items:flex-start}
+.contact-item .ci-icon{font-size:1.5rem;flex-shrink:0;width:40px;height:40px;background:rgba(244,166,35,0.1);border-radius:50%;display:flex;align-items:center;justify-content:center}
+.contact-item .ci-content h4{font-weight:700;color:var(--primary);font-size:.95rem;margin-bottom:2px}
+.contact-item .ci-content p,.contact-item .ci-content a{font-size:.95rem;color:var(--text)}
+.contact-item .ci-content a:hover{color:var(--accent)}
+.map-placeholder{width:100%;aspect-ratio:4/3;background:#d1d5db;border-radius:var(--radius);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;margin-top:16px;cursor:pointer;transition:all .2s;border:2px dashed var(--border);text-decoration:none}
+.map-placeholder:hover{background:#c4c8cc;border-color:var(--accent)}
+.map-placeholder span.map-icon{font-size:2.5rem}
+.map-placeholder span.map-text{font-weight:700;color:var(--primary);font-size:1rem}
+
+/* FOOTER */
+.footer{background:var(--primary);color:rgba(255,255,255,0.8);padding:40px 24px}
+.footer-inner{max-width:var(--max-w);margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px}
+.footer-left h3{color:#fff;font-size:1.2rem;font-weight:800;margin-bottom:4px}
+.footer-left h3 span{color:var(--accent)}
+.footer-left p{font-size:.9rem}
+.footer-socials{display:flex;gap:16px;align-items:center}
+.footer-socials a{display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,0.1);transition:all .2s}
+.footer-socials a:hover{background:var(--accent);transform:translateY(-2px)}
+.footer-socials a svg{width:20px;height:20px;fill:#fff}
+.footer-copy{width:100%;text-align:center;padding-top:24px;margin-top:24px;border-top:1px solid rgba(255,255,255,0.1);font-size:.85rem;color:rgba(255,255,255,0.5)}
+
+/* WHATSAPP FLOAT */
+.wa-float{position:fixed;bottom:24px;right:24px;z-index:999;width:60px;height:60px;background:var(--green);border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 16px rgba(37,211,102,0.4);transition:all .2s;animation:wa-bounce 3s ease-in-out infinite}
+.wa-float:hover{transform:scale(1.1);box-shadow:0 6px 24px rgba(37,211,102,0.5)}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+@keyframes wa-bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.wa-float .wa-tooltip{position:absolute;right:70px;background:var(--primary);color:#fff;padding:8px 14px;border-radius:6px;font-size:.8rem;font-weight:600;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s;top:50%;transform:translateY(-50%)}
+.wa-float .wa-tooltip::after{content:'';position:absolute;right:-6px;top:50%;transform:translateY(-50%);border:6px solid transparent;border-left-color:var(--primary)}
+.wa-float:hover .wa-tooltip{opacity:1}
+
+/* EMERGENCY BANNER */
+.emergency-strip{background:linear-gradient(90deg,var(--accent),#e8941a);padding:8px 16px;text-align:center;font-weight:700;font-size:.85rem;color:var(--primary);position:relative}
+.emergency-strip a{color:var(--primary);text-decoration:underline}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header" id="header">
+<div class="header-inner">
+<a href="#" class="logo">Globe <span>Plumbing & Heating</span></a>
+<nav>
+<ul class="nav-links">
+<li><a href="#hero">Home</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#work">Work</a></li>
+<li><a href="#reviews">Reviews</a></li>
+<li><a href="#contact">Contact</a></li>
+<li><a href="tel:+447528321489" class="nav-cta">📞 Call Now</a></li>
+</ul>
+</nav>
+<button class="hamburger" id="hamburger" aria-label="Toggle menu">
+<span></span><span></span><span></span>
+</button>
+</div>
+<div class="mobile-menu" id="mobileMenu">
+<a href="#hero" onclick="closeMenu()">Home</a>
+<a href="#services" onclick="closeMenu()">Services</a>
+<a href="#work" onclick="closeMenu()">Work</a>
+<a href="#reviews" onclick="closeMenu()">Reviews</a>
+<a href="#contact" onclick="closeMenu()">Contact</a>
+<a href="tel:+447528321489" class="mobile-call">📞 Call +447528321489</a>
+</div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+<div class="hero-content">
+<div class="emergency-badge">⚡ 24-HOUR EMERGENCY SERVICE</div>
+<h1>Expert <span>Plumber</span> Services in Sheffield S12 2LJ</h1>
+<p class="hero-sub">Trusted father &amp; son team rated <strong>5.0 stars from 30 reviews</strong>. Specialists in bathroom refits, boiler servicing, gas safety checks &amp; general plumbing. Sensible prices, quality workmanship — serving Gleadless &amp; all of Sheffield.</p>
+<div class="hero-buttons">
+<a href="tel:+447528321489" class="btn-primary">📞 Call +447528321489</a>
+<a href="https://wa.me/447528321489?text=Hi%2C%20I%20found%20your%20website%20and%20would%20like%20a%20quote." target="_blank" rel="noopener" class="btn-outline">💬 WhatsApp Us</a>
+</div>
+<div class="trust-bar">
+<span class="trust-pill">★ 5.0 Stars (30 Reviews)</span>
+<span class="trust-pill">✓ Fully Insured</span>
+<span class="trust-pill">⚡ 24/7 Available</span>
+</div>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+<div class="container">
+<div class="section-heading">
+<h2>About Globe Plumbing & Heating</h2>
+<p>Your local trusted plumbers in Gleadless, Sheffield</p>
+</div>
+<div class="about-grid">
+<div class="about-text">
+<p>Globe Plumbing and Heating is a proud <strong>father and son team</strong> based right here in Gleadless, Sheffield. Led by Brad, we've built our reputation on honest communication, quality workmanship, and sensible pricing that our customers truly value.</p>
+<p>We specialise in <strong>bathroom refits, boiler servicing, gas safety checks, radiator relocations, and all aspects of general plumbing</strong>. Whether it's a small repair or a full bathroom transformation, we treat every job with the same care and attention to detail. Our customers love that we keep them informed every step of the way — explaining the situation, the process, and the options clearly.</p>
+<p>With a <strong>perfect 5.0-star rating</strong> across 30 reviews and a <strong>100% recommendation rate</strong>, we let our work speak for itself. We're proud to be LGBTQ+ friendly and welcoming to all. When you need a plumber you can trust, Globe is here — <strong>24 hours a day, 7 days a week</strong>.</p>
+<span class="lgbtq-badge">🏳️‍🌈 LGBTQ+ Friendly</span>
+</div>
+<div class="stats-grid">
+<div class="stat-card">
+<div class="stat-icon">⭐</div>
+<div class="stat-value">5.0</div>
+<div class="stat-label">Star Rating</div>
+</div>
+<div class="stat-card">
+<div class="stat-icon">💬</div>
+<div class="stat-value">30</div>
+<div class="stat-label">Verified Reviews</div>
+</div>
+<div class="stat-card">
+<div class="stat-icon">⚡</div>
+<div class="stat-value">24/7</div>
+<div class="stat-label">Emergency Service</div>
+</div>
+<div class="stat-card">
+<div class="stat-icon">📍</div>
+<div class="stat-value">S12</div>
+<div class="stat-label">Sheffield & Surrounding</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+<div class="container">
+<div class="section-heading">
+<h2>Our Services</h2>
+<p>Professional plumbing solutions for every need</p>
+</div>
+<div class="services-grid">
+<div class="service-card">
+<div class="service-icon">🛁</div>
+<h3>Bathroom Refits</h3>
+<p>Complete bathroom design and installation tailored to your vision. We manage everything from plumbing and tiling to organising specialist trades for a stress-free experience.</p>
+</div>
+<div class="service-card">
+<div class="service-icon">🔥</div>
+<h3>Boiler Servicing & Repair</h3>
+<p>Keep your boiler running safely and efficiently with our professional servicing. We diagnose and fix faults quickly to restore your heating and hot water.</p>
+</div>
+<div class="service-card">
+<div class="service-icon">🔒</div>
+<h3>Gas Safety Checks</h3>
+<p>Essential landlord and homeowner gas safety inspections to keep your property compliant and your family safe. Certificates issued on completion.</p>
+</div>
+<div class="service-card">
+<div class="service-icon">🌡️</div>
+<h3>Radiator Moves & Installation</h3>
+<p>Need radiators relocated or new ones installed? We ensure optimal placement for maximum warmth and efficiency throughout your home.</p>
+</div>
+<div class="service-card">
+<div class="service-icon">🔧</div>
+<h3>General Plumbing</h3>
+<p>From leaking taps and burst pipes to toilet repairs and appliance connections. No job too small — we handle all day-to-day plumbing needs with care.</p>
+</div>
+<div class="service-card">
+<div class="service-icon">⚡</div>
+<h3>24-Hour Emergency Plumbing</h3>
+<p>Burst pipe at midnight? Boiler broken in winter? We're available 24/7 for emergency call-outs across Sheffield. Fast response when you need it most.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- PORTFOLIO -->
+<section class="portfolio" id="work">
+<div class="container">
+<div class="section-heading">
+<h2>Our Work</h2>
+<p>Real jobs, real results</p>
+</div>
+<div class="portfolio-grid">
+<div class="portfolio-card">
+<div class="ba-split">
+<div class="ba-side ba-before">
+<span class="ba-label">BEFORE</span>
+<span class="ba-icon">📷</span>
+<span class="ba-text">Before Photo</span>
+</div>
+<div class="ba-divider"></div>
+<div class="ba-side ba-after">
+<span class="ba-label">AFTER</span>
+<span class="ba-icon">📷</span>
+<span class="ba-text">After Photo</span>
+</div>
+</div>
+<div class="portfolio-caption">
+<p>Your before &amp; after photos would appear here</p>
+<span class="demo-badge">Demo · Innov8 Workflows</span>
+</div>
+</div>
+<div class="portfolio-card">
+<div class="ba-split">
+<div class="ba-side ba-before">
+<span class="ba-label">BEFORE</span>
+<span class="ba-icon">📷</span>
+<span class="ba-text">Before Photo</span>
+</div>
+<div class="ba-divider"></div>
+<div class="ba-side ba-after">
+<span class="ba-label">AFTER</span>
+<span class="ba-icon">📷</span>
+<span class="ba-text">After Photo</span>
+</div>
+</div>
+<div class="portfolio-caption">
+<p>Your before &amp; after photos would appear here</p>
+<span class="demo-badge">Demo · Innov8 Workflows</span>
+</div>
+</div>
+<div class="portfolio-card">
+<div class="ba-split">
+<div class="ba-side ba-before">
+<span class="ba-label">BEFORE</span>
+<span class="ba-icon">📷</span>
+<span class="ba-text">Before Photo</span>
+</div>
+<div class="ba-divider"></div>
+<div class="ba-side ba-after">
+<span class="ba-label">AFTER</span>
+<span class="ba-icon">📷</span>
+<span class="ba-text">After Photo</span>
+</div>
+</div>
+<div class="portfolio-caption">
+<p>Your before &amp; after photos would appear here</p>
+<span class="demo-badge">Demo · Innov8 Workflows</span>
+</div>
+</div>
+<div class="portfolio-card">
+<div class="ba-split">
+<div class="ba-side ba-before">
+<span class="ba-label">BEFORE</span>
+<span class="ba-icon">📷</span>
+<span class="ba-text">Before Photo</span>
+</div>
+<div class="ba-divider"></div>
+<div class="ba-side ba-after">
+<span class="ba-label">AFTER</span>
+<span class="ba-icon">📷</span>
+<span class="ba-text">After Photo</span>
+</div>
+</div>
+<div class="portfolio-caption">
+<p>Your before &amp; after photos would appear here</p>
+<span class="demo-badge">Demo · Innov8 Workflows</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews" id="reviews">
+<div class="container">
+<div class="section-heading">
+<h2>Customer Reviews</h2>
+<p>What our customers say about us</p>
+</div>
+<div class="reviews-header">
+<div class="overall-rating">⭐ 5.0 Stars (30 Reviews)</div>
+</div>
+<div class="reviews-grid">
+<div class="review-card">
+<div class="review-quote">"</div>
+<p class="review-text">Great service and quality workmanship from Globe who fitted our new bathroom. From start to finish, they kept us informed, did a professional job and organised other trades. We love the results and would highly recommend them.</p>
+<div class="review-author">Lindsey Copley</div>
+<div class="review-stars">★★★★★</div>
+</div>
+<div class="review-card">
+<div class="review-quote">"</div>
+<p class="review-text">It's a refurbishment job for a small toilet and shower room. Brad offered me the best price and the job was done to a very satisfactory standard. Would definitely use Globe again.</p>
+<div class="review-author">Yuming Liu</div>
+<div class="review-stars">★★★★★</div>
+</div>
+<div class="review-card">
+<div class="review-quote">"</div>
+<p class="review-text">Father and son team have worked on several projects for me, appliances, a whole bathroom, moving radiators, safety checks and gas services - all a great job. The thing I like best about Globe is that they explain the situation, the process and the options clearly.</p>
+<div class="review-author">Cathie McCartan</div>
+<div class="review-stars">★★★★★</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+<div class="container">
+<div class="section-heading">
+<h2>Get in Touch</h2>
+<p>Request a free quote or book a service</p>
+</div>
+<div class="contact-grid">
+<div>
+<form onsubmit="handleSubmit(event)">
+<div class="form-group">
+<label for="name">Full Name *</label>
+<input type="text" id="name" name="name" required placeholder="Your full name">
+</div>
+<div class="form-group">
+<label for="email">Email Address *</label>
+<input type="email" id="email" name="email" required placeholder="your@email.com">
+</div>
+<div class="form-group">
+<label for="phone">Phone Number</label>
+<input type="tel" id="phone" name="phone" placeholder="Your phone number (optional)">
+</div>
+<div class="form-group">
+<label for="message">Message *</label>
+<textarea id="message" name="message" required placeholder="Tell us about your plumbing needs..."></textarea>
+</div>
+<button type="submit" class="btn-submit">Send Enquiry →</button>
+</form>
+<p class="form-note">We aim to respond within 24 hours. For emergencies call us directly on <a href="tel:+447528321489" style="color:var(--accent);font-weight:600;">+44 7528 321489</a>.</p>
+</div>
+<div class="contact-info">
+<div class="contact-item">
+<div class="ci-icon">📍</div>
+<div class="ci-content">
+<h4>Our Address</h4>
+<p>881 Gleadless Rd, Gleadless,<br>Sheffield S12 2LJ</p>
+</div>
+</div>
+<div class="contact-item">
+<div class="ci-icon">📞</div>
+<div class="ci-content">
+<h4>Phone</h4>
+<a href="tel:+447528321489">+44 7528 321489</a>
+</div>
+</div>
+<div class="contact-item">
+<div class="ci-icon">⏰</div>
+<div class="ci-content">
+<h4>Opening Hours</h4>
+<p>Monday – Friday: 8:00am – 6:00pm<br>Saturday: 9:00am – 4:00pm<br>Sunday: Emergency calls only<br><strong style="color:var(--accent);">⚡ 24/7 Emergency Service Available</strong></p>
+</div>
+</div>
+<div class="contact-item">
+<div class="ci-icon">💬</div>
+<div class="ci-content">
+<h4>WhatsApp</h4>
+<a href="https://wa.me/447528321489?text=Hi%2C%20I%20found%20your%20website%20and%20would%20like%20a%20quote." target="_blank" rel="noopener">Message us on WhatsApp</a>
+</div>
+</div>
+<a href="https://www.google.com/maps/place/Globe+plumbing+and+heating/@53.344927,-1.4249512" target="_blank" rel="noopener" class="map-placeholder">
+<span class="map-icon">📍</span>
+<span class="map-text">Find Us on Google Maps</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+<div class="footer-inner">
+<div class="footer-left">
+<h3>Globe <span>Plumbing & Heating</span></h3>
+<p>Trusted plumbing services in Sheffield — available 24/7</p>
+</div>
+<div class="footer-socials">
+<a href="https://www.facebook.com/globeplumbingandheating" target="_blank" rel="noopener" aria-label="Facebook">
+<svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+</a>
+<a href="#" title="Coming soon" aria-label="Instagram">
+<svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+</a>
+</div>
+</div>
+<div class="footer-copy">© 2025 Globe Plumbing and Heating. Demo site by Innov8 Workflows.</div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/447528321489?text=Hi%2C%20I%20found%20your%20website%20and%20would%20like%20a%20quote." target="_blank" rel="noopener" class="wa-float" aria-label="Chat on WhatsApp">
+<span class="wa-tooltip">Chat on WhatsApp</span>
+<svg viewBox="0 0 32 32"><path d="M16.004 0C7.165 0 .002 7.159.002 15.995c0 2.82.737 5.576 2.137 8.003L.01 32l8.186-2.09a15.95 15.95 0 007.808 2.03C24.839 31.94 32 24.782 32 15.946 32 7.159 24.843 0 16.004 0zm0 29.307a13.28 13.28 0 01-6.97-1.97l-.5-.298-5.18 1.323 1.383-5.06-.326-.52a13.22 13.22 0 01-2.043-7.087c0-7.342 5.98-13.317 13.336-13.317 7.309 0 13.337 5.975 13.337 13.317-.05 7.392-6.028 13.368-13.337 13.368v-.056zm7.308-9.98c-.4-.2-2.368-1.17-2.736-1.302-.368-.132-.636-.2-.904.2-.268.4-1.036 1.302-1.27 1.57-.235.268-.469.301-.869.1-.4-.2-1.688-.622-3.216-1.983-1.188-1.06-1.99-2.369-2.224-2.769-.234-.4-.025-.616.176-.815.18-.18.4-.468.6-.702.2-.234.267-.4.4-.668.134-.268.067-.502-.033-.702-.1-.2-.904-2.18-1.238-2.983-.326-.783-.657-.678-.904-.69h-.77c-.267 0-.702.1-1.07.5-.368.4-1.404 1.372-1.404 3.346 0 1.974 1.438 3.882 1.638 4.15.2.268 2.83 4.322 6.862 6.06.958.414 1.706.662 2.29.847.962.306 1.838.263 2.53.16.772-.116 2.368-.969 2.703-1.905.334-.936.334-1.738.234-1.905-.1-.168-.368-.268-.769-.468z"/></svg>
+</a>
+
+<script>
+// Header scroll effect
+const header = document.getElementById('header');
+window.addEventListener('scroll', function() {
+  if (window.scrollY > 10) {
+    header.classList.add('scrolled');
+  } else {
+    header.classList.remove('scrolled');
+  }
+});
+
+// Hamburger menu
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobileMenu');
+
+hamburger.addEventListener('click', function() {
+  hamburger.classList.toggle('active');
+  mobileMenu.classList.toggle('open');
+});
+
+function closeMenu() {
+  hamburger.classList.remove('active');
+  mobileMenu.classList.remove('open');
+}
+
+// Close mobile menu when clicking outside
+document.addEventListener('click', function(e) {
+  if (!hamburger.contains(e.target) && !mobileMenu.contains(e.target)) {
+    closeMenu();
+  }
+});
+
+// Form handler
+function handleSubmit(e) {
+  e.preventDefault();
+  var form = e.target;
+  var name = form.querySelector('#name').value;
+  var btn = form.querySelector('.btn-submit');
+  btn.textContent = '✓ Enquiry Sent!';
+  btn.style.background = '#22c55e';
+  btn.style.color = '#fff';
+  setTimeout(function() {
+    btn.textContent = 'Send Enquiry →';
+    btn.style.background = '';
+    btn.style.color = '';
+    form.reset();
+  }, 3000);
+}
+
+// Smooth scroll for anchor links (fallback)
+document.querySelectorAll('a[href^="#"]').forEach(function(anchor) {
+  anchor.addEventListener('click', function(e) {
+    var target = document.querySelector(this.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      var offset = 64;
+      var top = target.getBoundingClientRect().top + window.pageYOffset - offset;
+      window.scrollTo({ top: top, behavior: 'smooth' });
+    }
+  });
+});
+</script>
+</body>
+</html>
